@@ -1,0 +1,16 @@
+version: 2.1
+description: "My test orb"
+commands:
+  say-hello:
+    description: "Print Hello"
+    steps:
+      - run: echo "Hello, CircleCI!"
+jobs:
+  hello-job:
+    steps:
+      - say-hello
+orbs: {}
+workflows:
+  hello-workflow:
+    jobs:
+      - hello-job
